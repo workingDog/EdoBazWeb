@@ -1,10 +1,8 @@
 #  EdoBaz 
 
-
 **EdoBaz** in [App Store](https://apps.apple.com/us/app/edobaz/id6793745274?itscg=30200&itsct=apps_box_link&mttnsubad=6793745274)
 
-
-**EdoBaz** helps you use the Edo Bus, Chuo City’s community bus service in Tokyo.
+helps you use the Edo Bus, Chuo City’s community bus service in Tokyo.
 
 View live bus locations on an interactive map, check bus stop timetables, and quickly find the nearest bus stop from your current location.
 
